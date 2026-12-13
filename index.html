@@ -3,6 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
     <title>Wojciech Żychoń — pisma urzędowe, odwołania i reklamacje | Biuro Administracyjno-Redakcyjne</title>
     <meta name="description" content="Pomagam załatwić trudną sprawę urzędową na piśmie: odwołania, wnioski, reklamacje i pisma administracyjne. Zdalnie w całej Polsce, ceny od 100 zł, pierwsza wycena bez zobowiązań.">
     <meta property="og:title" content="Biuro Administracyjno-Redakcyjne Wojciech Żychoń">
@@ -354,6 +355,25 @@
         .about-me p { color:var(--text-muted); }
         @media (max-width:768px) { .about-me { grid-template-columns:1fr; padding:1.5rem; } }
 
+
+        .site-nav { position:sticky; top:0; z-index:50; background:rgba(255,255,255,0.96); border-bottom:1px solid var(--border-color); padding:0.75rem 1rem; display:flex; align-items:center; justify-content:space-between; gap:1rem; flex-wrap:wrap; }
+        .brand { display:flex; align-items:center; gap:0.7rem; color:var(--primary-dark); font-weight:800; text-decoration:none; }
+        .brand img { width:42px; height:42px; }
+        .nav-links { display:flex; gap:1rem; flex-wrap:wrap; }
+        .nav-links a { color:var(--primary); text-decoration:none; font-weight:650; }
+        .nav-links a:hover { text-decoration:underline; }
+        .tool-section, .audience-section, .cases-section { background:var(--bg-card); border-radius:16px; padding:2.5rem; box-shadow:0 4px 15px rgba(0,0,0,0.04); margin-bottom:4rem; }
+        .calculator { display:grid; grid-template-columns:1fr 1fr auto; gap:1rem; align-items:end; margin-top:1.5rem; }
+        .calculator label { font-weight:650; color:var(--primary-dark); }
+        .calculator select, .calculator input { width:100%; box-sizing:border-box; margin-top:0.4rem; padding:0.85rem; border:1px solid var(--border-color); border-radius:8px; font:inherit; }
+        .calc-result { margin-top:1.25rem; padding:1.1rem; background:#eff6ff; border:1px solid #bfdbfe; border-radius:10px; color:var(--primary-dark); font-weight:650; }
+        .audience-grid, .case-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:1.25rem; margin-top:1.5rem; }
+        .audience-card, .case-card { border:1px solid var(--border-color); border-radius:12px; padding:1.6rem; background:#f8fafc; }
+        .audience-card h3, .case-card h3 { color:var(--primary); margin-top:0; }
+        .audience-card p, .case-card p, .tool-section p { color:var(--text-muted); }
+        .certificate-img { width:100%; max-width:420px; border-radius:12px; border:1px solid var(--border-color); margin-top:1rem; }
+        @media (max-width:768px) { .calculator { grid-template-columns:1fr; } .tool-section, .audience-section, .cases-section { padding:1.5rem; } .nav-links { font-size:0.95rem; } }
+
         footer {
             text-align: center;
             padding: 2rem;
@@ -363,8 +383,30 @@
             margin-top: 4rem;
         }
     </style>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ProfessionalService",
+      "name": "Biuro Administracyjno-Redakcyjne Wojciech Żychoń",
+      "url": "https://wojciechzychon-rgb.github.io/Wojtek/",
+      "telephone": "+48736939647",
+      "email": "wojciech.zychon@gmail.com",
+      "priceRange": "od 100 zł",
+      "areaServed": "Polska",
+      "address": {"@type": "PostalAddress", "addressLocality": "Katowice", "addressCountry": "PL"},
+      "openingHours": "Mo-Fr 08:00-18:00",
+      "description": "Pisma urzędowe, odwołania, wnioski, reklamacje i obsługa administracyjna firm. Zdalnie w całej Polsce."
+    }
+    </script>
 </head>
 <body>
+    <nav class="site-nav" aria-label="Menu strony">
+        <a class="brand" href="index.html"><img src="favicon.svg" alt="">Biuro Administracyjno-Redakcyjne</a>
+        <div class="nav-links">
+            <a href="#uslugi">Usługi</a><a href="#cennik">Cennik</a><a href="#opinie">Opinie</a><a href="#poradnik">Poradnik</a><a href="#kalkulator">Kalkulator terminu</a><a href="#wycena">Kontakt</a>
+        </div>
+    </nav>
+
 
     <header>
         <h1>Wojciech Żychoń</h1>
@@ -409,7 +451,7 @@
         </div>
 
         <!-- Sekcja Oferty -->
-        <h2 class="section-title">Zakres Usług</h2>
+        <h2 class="section-title" id="uslugi">Zakres Usług</h2>
         <p class="section-intro">Kompleksowe wsparcie administracyjne dla osób prywatnych, seniorów, rodzin i małych firm — zdalnie, w całej Polsce.</p>
         <div class="services-grid">
             <div class="service-card">
@@ -451,7 +493,7 @@
             <div class="step-card"><span class="step-number">4</span><h3>Sprawdzasz przed wysłaniem</h3><p>Otrzymujesz gotowy projekt do sprawdzenia danych. Pomogę też przy kolejnej odpowiedzi urzędu lub firmy.</p></div>
         </div>
 
-        <h2 class="section-title">Cennik</h2>
+        <h2 class="section-title" id="cennik">Cennik</h2>
         <p class="section-intro">Ostateczna cena zależy od zakresu sprawy i dokumentów. Zawsze poznasz ją przed rozpoczęciem pracy.</p>
         <div class="pricing-grid">
             <div class="price-card"><h3>Pojedyncze pismo</h3><div class="price">od 100 zł</div><p>Wnioski, odwołania, reklamacje, skargi i inne pisma administracyjne. Termin ustalamy indywidualnie.</p></div>
@@ -495,7 +537,7 @@
             </div>
         </div>
 
-        <h2 class="section-title">Opinie klientów</h2>
+        <h2 class="section-title" id="opinie">Opinie klientów</h2>
         <div class="review-grid">
             <article class="review-card">
                 <div class="stars" aria-label="Ocena 5 na 5">★★★★★</div>
@@ -505,6 +547,7 @@
             <article class="review-card">
                 <div class="stars" aria-label="Ocena 5 na 5">★★★★★</div>
                 <blockquote>Biuro posiada Certyfikat Profesjonalnego Sprzedawcy Oferteo oraz ocenę 5,0/5 na wizytówce Google.</blockquote>
+                <img class="certificate-img" src="certyfikat-oferteo.png" alt="Certyfikat Profesjonalnego Sprzedawcy Oferteo">
                 <p class="review-source"><a href="https://www.google.com/search?q=Wojciech+%C5%BBycho%C5%84+%E2%80%93+Redagowanie+Pism+Urz%C4%99dowych+i+Wsparcie+Biurowe" target="_blank" rel="noopener">Zobacz wizytówkę Google</a></p>
             </article>
         </div>
@@ -523,7 +566,7 @@
             </div>
         </section>
 
-        <h2 class="section-title">Poradnik</h2>
+        <h2 class="section-title" id="poradnik">Poradnik</h2>
         <p class="section-intro">Krótkie, praktyczne wyjaśnienia najczęstszych problemów urzędowych i konsumenckich.</p>
         <div class="guide-grid">
             <article class="guide-card"><h3>Podwójne awizo — kiedy termin zaczyna biec?</h3><p>Nieodebranie listu z urzędu nie zawsze zatrzymuje termin. Sprawdź, jak działa doręczenie zastępcze.</p><a href="poradnik-podwojne-awizo.html">Czytaj poradnik →</a></article>
@@ -531,6 +574,46 @@
             <article class="guide-card"><h3>Firma milczy po reklamacji — co dalej?</h3><p>Po 14 dniach bez odpowiedzi reklamacja konsumenta może zostać uznana za przyjętą.</p><a href="poradnik-reklamacja-milczenie-firmy.html">Czytaj poradnik →</a></article>
             <article class="guide-card"><h3>Urząd zwleka ze sprawą — ponaglenie</h3><p>Gdy sprawa trwa zbyt długo albo urząd nie dotrzymuje terminu, możesz złożyć ponaglenie.</p><a href="poradnik-ponaglenie-do-urzedu.html">Czytaj poradnik →</a></article>
         </div>
+
+        <section class="tool-section" id="kalkulator" aria-labelledby="kalkulator-title">
+            <h2 id="kalkulator-title" class="section-title">Kalkulator terminu</h2>
+            <p>Wybierz rodzaj sprawy i datę doręczenia decyzji albo złożenia reklamacji. Kalkulator pokaże orientacyjny ostatni dzień terminu, z uwzględnieniem sobót, niedziel i świąt.</p>
+            <div class="calculator">
+                <label>Rodzaj terminu
+                    <select id="term-type">
+                        <option value="admin14">Odwołanie od decyzji administracyjnej — 14 dni</option>
+                        <option value="zus1m">Odwołanie od decyzji ZUS — 1 miesiąc</option>
+                        <option value="reklamacja14">Odpowiedź firmy na reklamację — 14 dni</option>
+                    </select>
+                </label>
+                <label>Data doręczenia / złożenia
+                    <input type="date" id="term-date">
+                </label>
+                <button class="btn-primary" type="button" onclick="calculateTerm()">Oblicz termin</button>
+            </div>
+            <div class="calc-result" id="term-result">Wybierz datę, aby obliczyć orientacyjny termin.</div>
+            <p><strong>Uwaga:</strong> wynik ma charakter orientacyjny. W konkretnej sprawie termin może wynikać z przepisów szczególnych albo pouczenia w decyzji. Jeśli termin jest bliski, zadzwoń: <a href="tel:736939647">736 939 647</a>.</p>
+            <p><a class="btn-secondary" href="checklista-dokumentow-przed-odwolaniem.pdf" download>Pobierz checklistę dokumentów przed odwołaniem (PDF)</a></p>
+        </section>
+
+        <section class="audience-section" aria-labelledby="dla-kogo-title">
+            <h2 id="dla-kogo-title" class="section-title">Pomoc dopasowana do Ciebie</h2>
+            <div class="audience-grid">
+                <article class="audience-card"><h3>Dla seniorów i rodzin</h3><p>Wyjaśniam decyzje prostym językiem, pomagam uporządkować dokumenty i przygotować pismo krok po kroku. Możesz zadzwonić i spokojnie opowiedzieć o sprawie — bez formularzy na początek.</p><a class="btn-primary" href="tel:736939647">📞 Zadzwoń: 736 939 647</a></article>
+                <article class="audience-card"><h3>Dla małych firm</h3><p>Przejmuję korespondencję administracyjną: odpowiedzi na reklamacje, wezwania do zapłaty, pisma do kontrahentów i szablony dokumentów. Pakiety miesięczne od 399 zł, bez długiej umowy.</p><a class="btn-secondary" href="#cennik">Zobacz pakiety dla firm</a></article>
+            </div>
+        </section>
+
+        <section class="cases-section" aria-labelledby="sprawy-title">
+            <h2 id="sprawy-title" class="section-title">Przykładowe sprawy</h2>
+            <p class="section-intro">Anonimowe przykłady sytuacji, w których pomagam przygotować pismo i uporządkować dokumenty.</p>
+            <div class="case-grid">
+                <article class="case-card"><h3>Decyzja odmowna z urzędu</h3><p>Analiza uzasadnienia, sprawdzenie terminu, lista brakujących dokumentów i projekt odwołania z argumentami.</p></article>
+                <article class="case-card"><h3>Odrzucona reklamacja</h3><p>Uporządkowanie faktów, powołanie się na prawa konsumenta i jasne żądanie wobec firmy.</p></article>
+                <article class="case-card"><h3>Brak odpowiedzi urzędu</h3><p>Sprawdzenie czasu postępowania i przygotowanie ponaglenia do organu wyższego stopnia.</p></article>
+                <article class="case-card"><h3>Wezwanie do zapłaty</h3><p>Odpowiedź na wezwanie, propozycja ugody albo wniosek o rozłożenie należności na raty.</p></article>
+            </div>
+        </section>
 
         <!-- Sekcja Kontaktu i Formularza -->
         <h2 class="section-title">Skontaktuj się ze mną</h2>
@@ -571,5 +654,54 @@
     </footer>
 
     <a class="mobile-call" href="tel:736939647">📞 Zadzwoń: 736 939 647</a>
+    <script>
+    function easterSunday(year) {
+        const a = year % 19, b = Math.floor(year / 100), c = year % 100;
+        const d = Math.floor(b / 4), e = b % 4, f = Math.floor((b + 8) / 25);
+        const g = Math.floor((b - f + 1) / 3), h = (19 * a + b - d - g + 15) % 30;
+        const i = Math.floor(c / 4), k = c % 4;
+        const l = (32 + 2 * e + 2 * i - h - k) % 7;
+        const m = Math.floor((a + 11 * h + 22 * l) / 451);
+        const month = Math.floor((h + l - 7 * m + 114) / 31);
+        const day = ((h + l - 7 * m + 114) % 31) + 1;
+        return new Date(year, month - 1, day);
+    }
+    function isHoliday(date) {
+        const fixed = ['01-01','01-06','05-01','05-03','08-15','11-01','11-11','12-25','12-26'];
+        const key = String(date.getMonth() + 1).padStart(2,'0') + '-' + String(date.getDate()).padStart(2,'0');
+        if (fixed.includes(key)) return true;
+        const easter = easterSunday(date.getFullYear());
+        const easterMonday = new Date(easter); easterMonday.setDate(easter.getDate() + 1);
+        const corpusChristi = new Date(easter); corpusChristi.setDate(easter.getDate() + 60);
+        const same = (a,b) => a.getFullYear()===b.getFullYear() && a.getMonth()===b.getMonth() && a.getDate()===b.getDate();
+        return same(date, easterMonday) || same(date, corpusChristi);
+    }
+    function shiftToWorkingDay(date) {
+        const result = new Date(date);
+        while (result.getDay() === 0 || result.getDay() === 6 || isHoliday(result)) {
+            result.setDate(result.getDate() + 1);
+        }
+        return result;
+    }
+    function calculateTerm() {
+        const type = document.getElementById('term-type').value;
+        const value = document.getElementById('term-date').value;
+        const output = document.getElementById('term-result');
+        if (!value) { output.textContent = 'Wybierz datę, aby obliczyć orientacyjny termin.'; return; }
+        const start = new Date(value + 'T12:00:00');
+        let end;
+        if (type === 'zus1m') {
+            end = new Date(start.getFullYear(), start.getMonth() + 1, start.getDate(), 12);
+            if (end.getMonth() !== (start.getMonth() + 1) % 12) {
+                end = new Date(start.getFullYear(), start.getMonth() + 2, 0, 12);
+            }
+        } else {
+            end = new Date(start); end.setDate(end.getDate() + 14);
+        }
+        const shifted = shiftToWorkingDay(end);
+        const fmt = d => d.toLocaleDateString('pl-PL', {weekday:'long', day:'numeric', month:'long', year:'numeric'});
+        output.textContent = 'Orientacyjny ostatni dzień terminu: ' + fmt(shifted) + '. Nie czekaj do ostatniego dnia — przygotowanie dobrego pisma wymaga czasu.';
+    }
+    </script>
 </body>
 </html>
