@@ -382,6 +382,24 @@
         .qr-img { width:220px; max-width:80%; border:1px solid var(--border-color); border-radius:12px; padding:0.75rem; background:white; }
         @media (max-width:768px) { .local-section, .review-cta { padding:1.5rem; } }
 
+
+        .accessibility-bar { position:sticky; top:0; z-index:1000; display:flex; flex-wrap:wrap; gap:0.5rem; justify-content:center; align-items:center; background:#172554; color:white; padding:0.55rem 1rem; font-size:0.95rem; }
+        .accessibility-bar button { border:1px solid rgba(255,255,255,.65); background:transparent; color:white; border-radius:999px; padding:0.35rem 0.8rem; font-weight:700; cursor:pointer; }
+        .accessibility-bar button:focus-visible, a:focus-visible, button:focus-visible { outline:3px solid #f59e0b; outline-offset:2px; }
+        html.large-text { font-size:118%; }
+        html.high-contrast body { background:#000; color:#fff; }
+        html.high-contrast .service-card, html.high-contrast .problem-card, html.high-contrast .step-card, html.high-contrast .price-card, html.high-contrast .faq-section, html.high-contrast .tool-section, html.high-contrast .audience-section, html.high-contrast .cases-section, html.high-contrast .local-section, html.high-contrast .review-cta, html.high-contrast .news-section { background:#111; color:#fff; border:2px solid #fff; }
+        html.high-contrast p, html.high-contrast li, html.high-contrast .section-subtitle { color:#fff !important; }
+        html.high-contrast a { color:#fde68a !important; }
+        .service-icon { width:58px; height:58px; display:grid; place-items:center; border-radius:16px; background:linear-gradient(135deg,#dbeafe,#fef3c7); font-size:1.8rem; margin-bottom:1rem; }
+        .news-section { background:var(--bg-card); border-radius:16px; padding:2.5rem; box-shadow:0 4px 15px rgba(0,0,0,0.04); margin-bottom:4rem; }
+        .news-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:1.25rem; margin-top:1.5rem; }
+        .news-card { border:1px solid var(--border-color); border-radius:14px; padding:1.4rem; background:#f8fafc; }
+        .news-card h3 { color:var(--primary); margin-top:0.4rem; }
+        .news-date { color:var(--text-muted); font-size:0.9rem; font-weight:700; text-transform:uppercase; letter-spacing:0.04em; }
+        .news-card a { font-weight:700; }
+        @media (max-width:768px) { .news-section { padding:1.5rem; } .accessibility-bar { justify-content:flex-start; } }
+
         footer {
             text-align: center;
             padding: 2rem;
@@ -408,6 +426,13 @@
     </script>
 </head>
 <body>
+    <div class="accessibility-bar" aria-label="Ułatwienia dostępności">
+        <strong>Dostępność:</strong>
+        <button type="button" id="fontToggle" aria-pressed="false">Większa czcionka</button>
+        <button type="button" id="contrastToggle" aria-pressed="false">Mocniejszy kontrast</button>
+        <a href="tel:736939647" style="color:white;font-weight:800;">📞 736 939 647</a>
+    </div>
+
     <nav class="site-nav" aria-label="Menu strony">
         <a class="brand" href="index.html"><img src="favicon.svg" alt="">Biuro Administracyjno-Redakcyjne</a>
         <div class="nav-links">
@@ -463,30 +488,37 @@
         <p class="section-intro">Kompleksowe wsparcie administracyjne dla osób prywatnych, seniorów, rodzin i małych firm — zdalnie, w całej Polsce.</p>
         <div class="services-grid">
             <div class="service-card">
+                <div class="service-icon" aria-hidden="true">🏛️</div>
                 <h3><a href="odwolania-od-decyzji.html">Sprawy urzędowe</a></h3>
                 <p>Analiza decyzji, odwołania, zażalenia, skargi, ponaglenia, wnioski o przywrócenie terminu, prośby o uzasadnienie decyzji i pomoc w kompletowaniu dokumentów.</p>
             </div>
             <div class="service-card">
+                <div class="service-icon" aria-hidden="true">🛡️</div>
                 <h3><a href="sprawy-zus-i-swiadczenia.html">ZUS, świadczenia i pomoc społeczna</a></h3>
                 <p>Wnioski, odwołania, pisma wyjaśniające, prośby o rozłożenie należności na raty, umorzenie lub odroczenie płatności, pisma dotyczące zasiłków, dodatków i orzeczeń.</p>
             </div>
             <div class="service-card">
+                <div class="service-icon" aria-hidden="true">🛒</div>
                 <h3><a href="reklamacje.html">Reklamacje i sprawy konsumenckie</a></h3>
                 <p>Reklamacje towarów i usług, odstąpienie od umowy, żądanie zwrotu pieniędzy, pisma do banków, ubezpieczycieli, operatorów i firm windykacyjnych.</p>
             </div>
             <div class="service-card">
+                <div class="service-icon" aria-hidden="true">🏠</div>
                 <h3><a href="sprawy-mieszkaniowe.html">Sprawy mieszkaniowe</a></h3>
                 <p>Pisma do spółdzielni, zarządcy i właściciela mieszkania, zgłoszenia usterek, spory o kaucję, czynsz, rozliczenia mediów oraz wnioski o ulgi lub raty.</p>
             </div>
             <div class="service-card">
+                <div class="service-icon" aria-hidden="true">💼</div>
                 <h3><a href="sprawy-pracownicze.html">Sprawy pracownicze</a></h3>
                 <p>Wypowiedzenia, pisma o zaległe wynagrodzenie, sprostowanie świadectwa pracy, odpowiedzi pracodawcy, podania, CV i listy motywacyjne.</p>
             </div>
             <div class="service-card">
+                <div class="service-icon" aria-hidden="true">💳</div>
                 <h3>Pisma finansowe i ugodowe</h3>
                 <p>Wezwania do zapłaty, odpowiedzi na wezwania, propozycje ugody, wnioski o raty i pisma wyjaśniające sytuację finansową.</p>
             </div>
             <div class="service-card">
+                <div class="service-icon" aria-hidden="true">🏢</div>
                 <h3><a href="obsluga-administracyjna-firm.html">Obsługa administracyjna firm</a></h3>
                 <p>Korespondencja z klientami i kontrahentami, odpowiedzi na reklamacje, wezwania do zapłaty, protokoły, notatki, oferty, szablony pism, porządkowanie dokumentów i pilnowanie terminów.</p>
             </div>
@@ -636,6 +668,32 @@
             <p><a class="btn-primary" href="https://www.google.com/search?q=Wojciech+%C5%BBycho%C5%84+%E2%80%93+Redagowanie+Pism+Urz%C4%99dowych+i+Wsparcie+Biurowe" target="_blank" rel="noopener">Wystaw opinię na wizytówce Google</a></p>
         </section>
 
+        <section class="news-section" aria-labelledby="aktualnosci-title">
+            <h2 id="aktualnosci-title" class="section-title">Aktualności i najnowsze rolki</h2>
+            <p class="section-subtitle">Krótkie wyjaśnienia praktycznych spraw urzędowych. Nowe tematy publikuję regularnie na Facebooku, LinkedInie i wizytówce Google.</p>
+            <div class="news-grid">
+                <article class="news-card">
+                    <div class="news-date">Najnowsza rolka</div>
+                    <h3>Podwójne awizo — termin może biec bez odebrania listu</h3>
+                    <p>Dowiedz się, kiedy pismo z urzędu uważa się za doręczone i dlaczego nie warto czekać z odwołaniem.</p>
+                    <p><a href="https://facebook.com/reel/2000877607963463/" target="_blank" rel="noopener">Obejrzyj rolkę na Facebooku →</a></p>
+                    <p><a href="poradnik-podwojne-awizo.html">Przeczytaj poradnik →</a></p>
+                </article>
+                <article class="news-card">
+                    <div class="news-date">Poradnik</div>
+                    <h3>Ile czasu masz na odwołanie od decyzji?</h3>
+                    <p>Termin administracyjny i termin od decyzji ZUS nie są takie same. Sprawdź różnicę przed wysłaniem pisma.</p>
+                    <p><a href="poradnik-termin-odwolania.html">Czytaj artykuł →</a></p>
+                </article>
+                <article class="news-card">
+                    <div class="news-date">Dla firm</div>
+                    <h3>Stała obsługa administracyjna bez zatrudniania pracownika</h3>
+                    <p>Pakiety korespondencji dla małych firm od 399 zł miesięcznie, bez długiej umowy i z fakturą bez VAT.</p>
+                    <p><a href="obsluga-administracyjna-firm.html">Zobacz pakiety dla firm →</a></p>
+                </article>
+            </div>
+        </section>
+
         <!-- Sekcja Kontaktu i Formularza -->
         <h2 class="section-title">Skontaktuj się ze mną</h2>
         <div class="contact-container">
@@ -724,6 +782,30 @@
         const fmt = d => d.toLocaleDateString('pl-PL', {weekday:'long', day:'numeric', month:'long', year:'numeric'});
         output.textContent = 'Orientacyjny ostatni dzień terminu: ' + fmt(shifted) + '. Nie czekaj do ostatniego dnia — przygotowanie dobrego pisma wymaga czasu.';
     }
+    </script>
+<script>
+    (function() {
+        var root = document.documentElement;
+        var fontBtn = document.getElementById('fontToggle');
+        var contrastBtn = document.getElementById('contrastToggle');
+        function sync() {
+            fontBtn.setAttribute('aria-pressed', root.classList.contains('large-text'));
+            contrastBtn.setAttribute('aria-pressed', root.classList.contains('high-contrast'));
+        }
+        if (localStorage.getItem('biuro-large-text') === '1') root.classList.add('large-text');
+        if (localStorage.getItem('biuro-high-contrast') === '1') root.classList.add('high-contrast');
+        fontBtn.addEventListener('click', function() {
+            root.classList.toggle('large-text');
+            localStorage.setItem('biuro-large-text', root.classList.contains('large-text') ? '1' : '0');
+            sync();
+        });
+        contrastBtn.addEventListener('click', function() {
+            root.classList.toggle('high-contrast');
+            localStorage.setItem('biuro-high-contrast', root.classList.contains('high-contrast') ? '1' : '0');
+            sync();
+        });
+        sync();
+    })();
     </script>
 </body>
 </html>
