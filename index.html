@@ -3,7 +3,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Wojciech Żychoń - Profesjonalne Usługi Administracyjne i Doradztwo</title>
+    <title>Wojciech Żychoń — pisma urzędowe, odwołania i reklamacje | Biuro Administracyjno-Redakcyjne</title>
+    <meta name="description" content="Pomagam załatwić trudną sprawę urzędową na piśmie: odwołania, wnioski, reklamacje i pisma administracyjne. Zdalnie w całej Polsce, ceny od 100 zł, pierwsza wycena bez zobowiązań.">
+    <meta property="og:title" content="Biuro Administracyjno-Redakcyjne Wojciech Żychoń">
+    <meta property="og:description" content="Pisma urzędowe, odwołania, wnioski i reklamacje. Zdalnie w całej Polsce, ceny od 100 zł.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://wojciechzychon-rgb.github.io/Wojtek/">
     <style>
         :root {
             --primary: #1e3a8a;
@@ -306,6 +311,34 @@
             background: var(--primary-dark);
         }
 
+
+        .hero-actions { display:flex; flex-wrap:wrap; gap:1rem; margin-top:1.75rem; }
+        .btn-primary, .btn-secondary { display:inline-block; padding:0.95rem 1.35rem; border-radius:8px; font-weight:700; text-decoration:none; }
+        .btn-primary { background:var(--primary); color:white; }
+        .btn-primary:hover { background:var(--primary-dark); }
+        .btn-secondary { background:#eff6ff; color:var(--primary); border:1px solid #bfdbfe; }
+        .trust-bar { display:grid; grid-template-columns:repeat(auto-fit,minmax(210px,1fr)); gap:1rem; margin:-1.5rem 0 3.5rem; }
+        .trust-item { background:var(--bg-card); border:1px solid var(--border-color); border-radius:12px; padding:1.1rem; text-align:center; font-weight:650; color:var(--primary-dark); box-shadow:0 4px 15px rgba(0,0,0,0.04); }
+        .trust-item span { display:block; margin-top:0.25rem; color:var(--text-muted); font-size:0.92rem; font-weight:500; }
+        .problem-grid, .steps-grid, .pricing-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:1.25rem; margin-bottom:4rem; }
+        .problem-card, .step-card, .price-card { background:var(--bg-card); border:1px solid var(--border-color); border-radius:12px; padding:1.6rem; box-shadow:0 4px 15px rgba(0,0,0,0.04); }
+        .problem-card h3, .step-card h3, .price-card h3 { color:var(--primary); margin-top:0; }
+        .problem-card p, .step-card p, .price-card p { color:var(--text-muted); }
+        .step-number { display:inline-flex; align-items:center; justify-content:center; width:2.2rem; height:2.2rem; border-radius:50%; background:var(--primary); color:white; font-weight:800; margin-bottom:0.8rem; }
+        .price { font-size:2rem; font-weight:800; color:var(--primary); margin:0.4rem 0; }
+        .faq-section { background:var(--bg-card); border-radius:16px; padding:2.5rem; box-shadow:0 4px 15px rgba(0,0,0,0.04); margin-bottom:4rem; }
+        .faq-section details { border-bottom:1px solid var(--border-color); padding:1rem 0; }
+        .faq-section summary { cursor:pointer; font-weight:700; color:var(--primary-dark); font-size:1.05rem; }
+        .faq-section p { color:var(--text-muted); }
+        .form-embed { width:100%; height:1080px; border:0; border-radius:10px; background:white; }
+        .mobile-call { display:none; }
+        @media (max-width:768px) {
+            body { padding-bottom:4.5rem; }
+            .mobile-call { display:block; position:fixed; left:1rem; right:1rem; bottom:1rem; z-index:100; background:var(--primary); color:white; text-align:center; padding:1rem; border-radius:999px; font-weight:800; text-decoration:none; box-shadow:0 10px 25px rgba(0,0,0,0.22); }
+            .faq-section { padding:1.5rem; }
+            .form-embed { height:1180px; }
+        }
+
         footer {
             text-align: center;
             padding: 2rem;
@@ -328,14 +361,36 @@
         <!-- Główna karta z Twoim zdjęciem -->
         <div class="hero-card">
             <div class="hero-content">
-                <h2>Redagowanie Pism Procesowych i Urzędowych</h2>
+                <h2>Pomagam załatwić trudną sprawę urzędową na piśmie</h2>
                 <p>Oferuję niezależną pomoc w sporządzaniu formalnych pism administracyjnych, odwołań oraz dokumentów urzędowych. Gwarantuję rzetelność, wieloletnie doświadczenie w urzędach i procedurach oraz indywidualne podejście do każdej sprawy.</p>
                 <p>Pomagam przejść przez skomplikowane procedury urzędowe, dbając o terminowość i poprawność formalną każdej składanej dokumentacji.</p>
                 <p><strong>Nie chodzi tylko o napisanie pisma.</strong> Pomagam załatwić sprawę administracyjną od początku do końca — od przeczytania decyzji, przez przygotowanie pisma, po pilnowanie terminu i kolejnej odpowiedzi.</p>
+                <div class="hero-actions">
+                    <a class="btn-primary" href="tel:736939647">📞 Zadzwoń: 736 939 647</a>
+                    <a class="btn-secondary" href="#wycena">Wyślij sprawę do bezpłatnej wyceny</a>
+                </div>
             </div>
             <div class="hero-image">
                 <img src="Wojtek.jpg" alt="Wojciech Żychoń">
             </div>
+        </div>
+
+        <div class="trust-bar" aria-label="Najważniejsze informacje">
+            <div class="trust-item">Certyfikat Oferteo<span>Profesjonalny Sprzedawca</span></div>
+            <div class="trust-item">Ceny od 100 zł<span>pierwsza wycena bez zobowiązań</span></div>
+            <div class="trust-item">Obsługa zdalna<span>cała Polska</span></div>
+            <div class="trust-item">Faktury bez VAT<span>termin ustalamy indywidualnie</span></div>
+        </div>
+
+        <h2 class="section-title">Czy to Twoja sytuacja?</h2>
+        <p class="section-intro">Nie musisz znać przepisów ani wiedzieć, jak nazywa się potrzebne pismo. Opisz problem, a pomogę dobrać właściwy krok.</p>
+        <div class="problem-grid">
+            <div class="problem-card"><h3>Dostałem decyzję z urzędu lub ZUS</h3><p>Pomogę zrozumieć decyzję, sprawdzić termin i przygotować odwołanie albo wniosek.</p></div>
+            <div class="problem-card"><h3>Firma odrzuciła reklamację</h3><p>Przygotuję pismo, w którym jasno przedstawisz swoje żądanie i podstawę reklamacji.</p></div>
+            <div class="problem-card"><h3>Urząd lub spółdzielnia nie odpowiada</h3><p>Pomogę przygotować ponaglenie, skargę albo kolejne pismo w sprawie.</p></div>
+            <div class="problem-card"><h3>Mam wezwanie do zapłaty</h3><p>Przygotuję odpowiedź, propozycję ugody lub wniosek o rozłożenie płatności na raty.</p></div>
+            <div class="problem-card"><h3>Nie wiem, jak napisać wniosek</h3><p>Uporządkuję fakty i dokumenty, a następnie przygotuję czytelne, formalne pismo.</p></div>
+            <div class="problem-card"><h3>Prowadzę firmę i brakuje mi czasu</h3><p>Przejmę korespondencję administracyjną, odpowiedzi na reklamacje i wezwania do zapłaty.</p></div>
         </div>
 
         <!-- Sekcja Oferty -->
@@ -372,6 +427,35 @@
             </div>
         </div>
         <p class="services-note">Ceny od 100 zł · termin ustalamy indywidualnie · pierwsza wycena bez zobowiązań · wystawiam faktury bez VAT · Biuro posiada Certyfikat Profesjonalnego Sprzedawcy Oferteo</p>
+
+        <h2 class="section-title">Jak wygląda współpraca?</h2>
+        <div class="steps-grid">
+            <div class="step-card"><span class="step-number">1</span><h3>Opisujesz sprawę</h3><p>Telefonicznie, e-mailem albo przez formularz. Na początku wystarczą najważniejsze fakty i informacja o terminie.</p></div>
+            <div class="step-card"><span class="step-number">2</span><h3>Otrzymujesz wycenę</h3><p>Pierwsza wycena jest bez zobowiązań. Cenę i termin ustalamy przed rozpoczęciem pracy.</p></div>
+            <div class="step-card"><span class="step-number">3</span><h3>Przygotowuję pismo</h3><p>Analizuję dokumenty, porządkuję argumenty i przygotowuję projekt pisma z podstawami prawnymi, gdy są potrzebne.</p></div>
+            <div class="step-card"><span class="step-number">4</span><h3>Sprawdzasz przed wysłaniem</h3><p>Otrzymujesz gotowy projekt do sprawdzenia danych. Pomogę też przy kolejnej odpowiedzi urzędu lub firmy.</p></div>
+        </div>
+
+        <h2 class="section-title">Cennik</h2>
+        <p class="section-intro">Ostateczna cena zależy od zakresu sprawy i dokumentów. Zawsze poznasz ją przed rozpoczęciem pracy.</p>
+        <div class="pricing-grid">
+            <div class="price-card"><h3>Pojedyncze pismo</h3><div class="price">od 100 zł</div><p>Wnioski, odwołania, reklamacje, skargi i inne pisma administracyjne. Termin ustalamy indywidualnie.</p></div>
+            <div class="price-card"><h3>Pakiet Start dla firm</h3><div class="price">399 zł / mies.</div><p>5 pism miesięcznie, bez długiej umowy. Niewykorzystane pisma przechodzą na kolejny miesiąc.</p></div>
+            <div class="price-card"><h3>Pakiet Standard dla firm</h3><div class="price">699 zł / mies.</div><p>10 pism miesięcznie i stałe wsparcie w korespondencji administracyjnej.</p></div>
+            <div class="price-card"><h3>Pakiet Intensywny dla firm</h3><div class="price">1 199 zł / mies.</div><p>20 pism miesięcznie dla firm z większą liczbą spraw i dokumentów.</p></div>
+        </div>
+        <p class="services-note">Pierwsza wycena bez zobowiązań · wystawiam faktury bez VAT</p>
+
+        <section class="faq-section" aria-labelledby="faq-title">
+            <h2 id="faq-title" class="section-title">Najczęstsze pytania</h2>
+            <details><summary>Ile kosztuje przygotowanie pisma?</summary><p>Ceny zaczynają się od 100 zł. Ostateczna wycena zależy od rodzaju sprawy, liczby dokumentów i zakresu pracy. Poznasz ją przed rozpoczęciem współpracy.</p></details>
+            <details><summary>Czy pierwsza wycena zobowiązuje do zamówienia?</summary><p>Nie. Możesz najpierw opisać sprawę i otrzymać wycenę, a dopiero potem zdecydować.</p></details>
+            <details><summary>Czy muszę przyjeżdżać osobiście?</summary><p>Nie. Obsługa odbywa się zdalnie, telefonicznie i e-mailem, na terenie całej Polski.</p></details>
+            <details><summary>Jak przesłać dokumenty?</summary><p>Po pierwszym kontakcie ustalimy bezpieczny sposób przesłania kopii dokumentów potrzebnych do sprawy. Nie wysyłaj oryginałów.</p></details>
+            <details><summary>Jak szybko będzie gotowe pismo?</summary><p>Termin ustalamy indywidualnie po zapoznaniu się ze sprawą. Jeśli obowiązuje Cię bliski termin urzędowy, powiedz o tym od razu.</p></details>
+            <details><summary>Czy wystawiasz fakturę?</summary><p>Tak, wystawiam faktury bez VAT.</p></details>
+            <details><summary>Czy reprezentujesz klientów przed sądem?</summary><p>Przygotowuję projekty pism i dokumentów administracyjnych. Nie jestem adwokatem ani radcą prawnym i nie prowadzę reprezentacji przed sądem.</p></details>
+        </section>
 
         <!-- Sekcja O mnie / Dlaczego warto -->
         <div class="about-section">
@@ -416,24 +500,11 @@
                 </div>
             </div>
 
-            <div class="contact-form-box">
-                <h3>Napisz wiadomość</h3>
-                <!-- Formularz przystosowany pod Netlify Forms -->
-                <form name="kontakt" method="POST" data-netlify="true">
-                    <div class="form-group">
-                        <label for="name">Twoje Imię:</label>
-                        <input type="text" id="name" name="name" required placeholder="np. Jan Kowalski">
-                    </div>
-                    <div class="form-group">
-                        <label for="email">Twój E-mail:</label>
-                        <input type="email" id="email" name="email" required placeholder="np. jan@example.com">
-                    </div>
-                    <div class="form-group">
-                        <label for="message">Treść wiadomości:</label>
-                        <textarea id="message" name="message" rows="4" required placeholder="Opisz krótko swoją sprawę..."></textarea>
-                    </div>
-                    <button type="submit" class="btn-submit">Wyślij wiadomość</button>
-                </form>
+            <div class="contact-form-box" id="wycena">
+                <h3>Bezpłatna wycena sprawy</h3>
+                <p>Opisz krótko sprawę. Skontaktuję się z Tobą z pierwszą wyceną bez zobowiązań.</p>
+                <iframe class="form-embed" title="Formularz bezpłatnej wyceny sprawy" src="https://docs.google.com/forms/d/e/1FAIpQLSfMhwrDAvrJc3Ofg1AbtE8NANydZ-X95TBQRD0wmdu-03tMWw/viewform?embedded=true" loading="lazy">Ładowanie formularza…</iframe>
+                <p>Formularz nie działa? <a href="https://docs.google.com/forms/d/e/1FAIpQLSfMhwrDAvrJc3Ofg1AbtE8NANydZ-X95TBQRD0wmdu-03tMWw/viewform" target="_blank" rel="noopener">Otwórz go w nowej karcie</a> albo napisz na <a href="mailto:wojciech.zychon@gmail.com">wojciech.zychon@gmail.com</a>.</p>
             </div>
 
         </div>
@@ -441,8 +512,12 @@
     </div>
 
     <footer>
-        <p>&copy; 2026 Wojciech Żychoń. Wszelkie prawa zastrzeżone. | Niezależne Usługi Administracyjne</p>
+        <p><strong>Biuro Administracyjno-Redakcyjne Wojciech Żychoń</strong> · Katowice, obsługa zdalna w całej Polsce<br>
+        📞 <a href="tel:736939647">736 939 647</a> · ✉️ <a href="mailto:wojciech.zychon@gmail.com">wojciech.zychon@gmail.com</a> · Pon.–pt. 8:00–18:00</p>
+        <p>Dane przesłane przez formularz służą wyłącznie do kontaktu i przygotowania wyceny. Przygotowuję projekty pism administracyjnych; nie jestem adwokatem ani radcą prawnym.</p>
+        <p>&copy; 2026 Wojciech Żychoń. Wszelkie prawa zastrzeżone.</p>
     </footer>
 
+    <a class="mobile-call" href="tel:736939647">📞 Zadzwoń: 736 939 647</a>
 </body>
 </html>
